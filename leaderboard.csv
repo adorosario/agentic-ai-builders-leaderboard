@@ -1,201 +1,201 @@
 rank,login,name,score,followers,merged_recent,reviews,isHireable,company,location
-1,SaladDay,SaladDay,70,768,50,63,True,,
-2,Soulter,Soulter,67,1276,50,42,True,@astrbotdevs @tencent ex @moonshotai,Blackhole
-3,he-yufeng,Yufeng He,67,774,50,143,True,@deepseek-ai,Beijing
-4,mxmzb,Maxim,67,104,50,280,True,Human in the loop.,International
-5,1lck,Lichenkang,66,74,50,62,True,,ShangHai
-6,jkomyno,Alberto Schiabel,66,408,50,269,True,@composioHQ,"Tbilisi, Georgia"
-7,kovsu,Konv Suu,66,87,50,116,True,,🌍
-8,rodrigooler,Oler,66,1226,45,212,True,Prismapay,"Remote, São Paulo"
-9,abhishekg999,Abhishek Govindarasu,65,18,50,174,True,,San Francisco
-10,adilsitos,Adilson Junior,65,17,50,592,True,Infisical,Brazil
-11,akhilmhdh,Akhil Mohan,65,213,50,432,True,@Infisical,Kottayam
-12,alexsoyes,Alex,65,138,50,145,True,AI-Driven Dev,France
-13,aniruddhaadak80,ANIRUDDHA ADAK,65,117,50,60,True,,
-14,axiomofjoy,Xander Song,65,64,50,220,True,,"San Francisco, CA"
-15,ehutt,Elizabeth Hutton,65,11,50,159,True,University of Southern California,"Los Angeles, CA"
-16,flipcyde101,Dillon,65,13,50,47,True,,"El Paso, Tx"
-17,jishnundth,Jishnu,65,21,38,214,True,@Infisical,"Kerala, India"
-18,kfallah,Kion Fallah,65,65,50,280,True,Georgia Tech,"Columbus, OH"
-19,maxkorp,Max Korp,65,47,50,90,True,@copilotkit,"Phoenix, AZ"
-20,shivamrawat1,Shivam Rawat,65,13,50,196,True,Minerva University,San Francisco
-21,CJstate,CJstate,64,8,50,77,True,,
-22,JJwilkin,josh w,64,8,50,208,True,,San Francisco
-23,feichuans,Feichuan,64,8,44,131,True,,
-24,Laptopmini,Laptopmini,63,11,50,40,True,,"San Francisco, CA"
-25,kazunori279,Kaz Sato,63,507,50,142,False,"Google, Inc.","Tokyo, Japan"
-26,morluto,morluto,63,15522,50,108,False,,Sinsai
-27,AlemTuzlak,Alem Tuzlak,62,648,50,217,False,,
-28,b84330808,Wei-Lun Li,62,6,50,68,True,,"Tokyo, Japan"
-29,dustywusty,Dusty,62,55,50,38,True,,Falken's Maze
-30,jerelvelarde,Jerel Velarde,62,266,50,150,False,,
-31,nabeelbaghoor,Nabeel Hassan,62,6,50,61,True,,"Lahore, Pakistan · open to remote"
-32,saimaneim,sai,62,6,50,450,True,,
-33,DeJeune,SuYao,61,80,50,82,False,Chinese Academy of Sciences University,
-34,aloneangel45,Aloneangel20,61,4,50,80,True,Open Source,Turkey
-35,kangfenmao,亢奋猫,61,406,50,58,False,,Shanghai - China
-36,moe-berri,,61,10,50,296,False,,
-37,ruanchaves,Ruan Chaves,61,69,50,35,True,,Brazil
-38,samjulien,Sam Julien,61,245,50,145,False,@CopilotKit,PNW
-39,404-Page-Found,404-Page-Found,60,12,50,224,False,,"VIC, Australia"
-40,Afloat16,Afloat,60,207,50,68,False,,"Shenzhen, China"
-41,Boulea7,Langning Zhang,60,44,50,50,False,ByteDance,Beijing
-42,Dhruv-Sharma29,Dhruv Sharma,60,20,50,103,False,Graphic Era (deemed to be university),"Dehradun, India"
-43,DietrichGebert,,60,3234,50,141,False,,
-44,DimitrisStaratzis,Dimitris Staratzis,60,26,50,708,False,NIrvana Labs,Remote
-45,EdwinjJ1,Evanlin,60,50,50,123,False,,
-46,EurFelux,Phantom,60,56,50,282,False,,GLOBE
-47,Hazenix,Hazenix,60,21,42,101,False,Central South University,"Changsha, Hunan, China"
-48,Krishang-Zinzuwadia,Krishang Zinzuwadia,60,31,50,86,False,,
-49,MichielMAnalytics,Michiel Voortman,60,26,50,236,False,boxd,bare metal
-50,PicardParis,Laurent Picard,60,73,27,79,False,@GoogleCloudPlatform,Paris
-51,RC-CHN,Ruochen Pan,60,129,50,47,False,Independent Developer,
-52,Riyanshverma,sync_riyansh,60,25,50,97,False,Immediate Joiner,"Jaipur, Rajasthan"
-53,RogerHYang,Roger Yang,60,61,50,100,False,,"San Francisco, CA"
-54,Sameerlite,Sameer Kankute,60,55,50,242,False,@BerriAI,
+1,SaladDay,SaladDay,70,769,50,64,True,,
+2,he-yufeng,Yufeng He,67,778,50,143,True,@deepseek-ai,Beijing
+3,mxmzb,Maxim,67,104,50,281,True,Human in the loop.,International
+4,1lck,Lichenkang,66,75,50,104,True,,ShangHai
+5,Soulter,Soulter,66,1275,50,41,True,@astrbotdevs @tencent ex @moonshotai,Blackhole
+6,jkomyno,Alberto Schiabel,66,409,50,252,True,@composioHQ,"Tbilisi, Georgia"
+7,kovsu,Konv Suu,66,87,50,117,True,,🌍
+8,abhishekg999,Abhishek Govindarasu,65,18,50,174,True,,San Francisco
+9,adilsitos,Adilson Junior,65,17,50,579,True,Infisical,Brazil
+10,akhilmhdh,Akhil Mohan,65,212,50,432,True,@Infisical,Kottayam
+11,alexsoyes,Alex,65,138,50,145,True,AI-Driven Dev,France
+12,aniruddhaadak80,ANIRUDDHA ADAK,65,117,50,60,True,,
+13,axiomofjoy,Xander Song,65,64,50,220,True,,"San Francisco, CA"
+14,ehutt,Elizabeth Hutton,65,11,50,159,True,University of Southern California,"Los Angeles, CA"
+15,flipcyde101,Dillon,65,12,50,49,True,,"El Paso, Tx"
+16,jishnundth,Jishnu,65,21,38,214,True,@Infisical,"Kerala, India"
+17,kfallah,Kion Fallah,65,65,50,280,True,Georgia Tech,"Columbus, OH"
+18,maxkorp,Max Korp,65,47,50,90,True,@copilotkit,"Phoenix, AZ"
+19,CJstate,CJstate,64,9,50,76,True,,
+20,JJwilkin,josh w,64,8,50,208,True,,San Francisco
+21,feichuans,Feichuan,64,8,44,131,True,,
+22,Laptopmini,Laptopmini,63,11,50,40,True,,"San Francisco, CA"
+23,kazunori279,Kaz Sato,63,507,50,115,False,"Google, Inc.","Tokyo, Japan"
+24,morluto,morluto,63,15567,50,142,False,,Sinsai
+25,AlemTuzlak,Alem Tuzlak,62,648,50,207,False,,
+26,b84330808,Wei-Lun Li,62,6,50,67,True,,"Tokyo, Japan"
+27,dustywusty,Dusty,62,56,50,38,True,,Falken's Maze
+28,jerelvelarde,Jerel Velarde,62,267,50,150,False,,
+29,nabeelbaghoor,Nabeel Hassan,62,6,50,65,True,,"Lahore, Pakistan · open to remote"
+30,saimaneim,sai,62,6,50,450,True,,
+31,DeJeune,SuYao,61,80,50,110,False,Chinese Academy of Sciences University,
+32,aloneangel45,Aloneangel20,61,4,50,81,True,Open Source,Turkey
+33,kangfenmao,亢奋猫,61,406,50,63,False,,Shanghai - China
+34,ruanchaves,Ruan Chaves,61,69,50,35,True,,Brazil
+35,samjulien,Sam Julien,61,244,50,145,False,@CopilotKit,PNW
+36,Afloat16,Afloat,60,211,50,88,False,,"Shenzhen, China"
+37,Boulea7,Langning Zhang,60,44,50,50,False,ByteDance,Beijing
+38,Chesars,Cesar,60,26,50,96,False,,Argentina
+39,Dhruv-Sharma29,Dhruv Sharma,60,19,50,103,False,Graphic Era (deemed to be university),"Dehradun, India"
+40,DietrichGebert,,60,3257,50,417,False,,
+41,DimitrisStaratzis,Dimitris Staratzis,60,26,50,708,False,NIrvana Labs,Remote
+42,EdwinjJ1,Evanlin,60,50,50,123,False,,
+43,EurFelux,Phantom,60,56,50,262,False,,GLOBE
+44,Hazenix,Hazenix,60,21,42,101,False,Central South University,"Changsha, Hunan, China"
+45,Krishang-Zinzuwadia,Krishang Zinzuwadia,60,32,50,86,False,,
+46,Manoj7ar,Manoj Kumar,60,16,50,73,False,,Ireland
+47,MichielMAnalytics,Michiel Voortman,60,26,50,236,False,boxd,bare metal
+48,PicardParis,Laurent Picard,60,73,27,79,False,@GoogleCloudPlatform,Paris
+49,RC-CHN,Ruochen Pan,60,128,50,48,False,Independent Developer,
+50,Riyanshverma,sync_riyansh,60,25,50,101,False,Immediate Joiner,"Jaipur, Rajasthan"
+51,RogerHYang,Roger Yang,60,61,50,100,False,,"San Francisco, CA"
+52,Sameerlite,Sameer Kankute,60,54,50,305,False,@BerriAI,
+53,Shizoqua,Lanre Shittu,60,41,50,45,False,,United Kingdom
+54,SiinXu,Siin Xu,60,24,50,63,False,,Shanghai
 55,Thiago-AS,Thiago Araújo da Silva,60,30,50,257,False,,"Brasília, Brazil"
 56,Yi-111-a,yi111,60,17,50,61,False,,
-57,ZKunZhang,Zhaokun,60,31,50,109,False,洋葱学园 @ycmfe 伴鱼,"Beijing, China"
+57,ZKunZhang,Zhaokun,60,31,50,110,False,洋葱学园 @ycmfe 伴鱼,"Beijing, China"
 58,ZYZ666-RGB,yuzhou,60,10,50,126,False,,
 59,adkah,Adrian Kahali,60,15,50,404,False,@Infisical,Montreal
-60,anticorrelator,Dustin Ngo,60,33,50,125,False,,
-61,ataibarkai,Atai Barkai,60,221,50,45,False,CopilotKit.ai,
-62,blindmansion,Nick Golden,60,11,35,66,False,,
-63,chitalian,Justin Torre,60,260,49,78,False,Helicone ,San Francisco
-64,chuenchen309,Andrew Chen,60,25,50,76,False,,"Taipei, Taiwan"
-65,colegottdank,,60,37,49,47,False,,
-66,contextablemark,Mark,60,35,50,83,False,,
-67,helmipradita,Helmi Pradita,60,12,50,114,False,,"Mojokerto, Jawa Timur"
-68,katiemn,Katie Nguyen,60,65,48,53,False,@ google,
-69,lb-vn,Andrey,60,21,49,614,False,@Infisical ,
-70,leninworld,Lenin Mookiah,60,61,50,128,False,,Universe
-71,maidul98,Maidul Islam,60,120,50,87,False,founder @Infisical,localhost
-72,mateo-berri,Mateo Wang,60,49,50,344,False,,
-73,octo-patch,Octopus,60,241,50,64,False,Independent Developer,San Francisco
-74,olearycrew,Brendan O'Leary,60,60,50,150,False,@ComposioHQ ,United States
-75,pratyushdeosingh,Pratyush Deo Singh,60,24,50,117,False,,
-76,ryan-crabbe-berri,,60,14,50,418,False,,
-77,saifsmailbox98,Saif Ur Rahman,60,40,50,1061,False,@Infisical ,
-78,scott-ray-wilson,Scott Wilson,60,26,50,758,False,,
-79,shaohuzhang1,,60,35,50,83,False,,
-80,sheensantoscapadngan,Sheen,60,93,50,626,False,@Infisical,Philippines
-81,tridha643,Tri,60,22,50,70,False,@ComposioHQ,
-82,varonix0,varonix,60,105,50,254,False,@Infisical,
-83,wabicai,wabiwabo,60,27,50,993,False,@OneKeyHQ ,
-84,wcqqq1214,Wei Chengqian,60,16,50,108,False,Guangxi University,"Nanning, China"
-85,whatevertogo,whatevertogo,60,26,50,82,False,中国,成都 
-86,xiehuanyi,Huanyi Xie,60,10,50,99,False,KAUST,
-87,yuneng-berri,yuneng-jiang,60,45,50,136,False,,
-88,zhangkom,zhang.kom,60,35,50,90,False,intel,"shenzhen, China"
-89,AI-WFox,Tam K. Pham,59,9,50,121,False,,Vietnam
-90,H2Shami,Hammad Shami,59,8,50,98,False,,
-91,Shallow-dusty,Fluoxetine Roselle,59,9,50,62,False,,
-92,carlosmonastyrski,,59,9,50,561,False,,
-93,justinsheu,Justin Sheu,59,8,38,249,False,,
-94,kerry-berri,Kerry Lu,59,9,50,464,False,LiteLLM,San Francisco
-95,seung-waedet,Seung-wa Akpan,59,8,26,53,False,,"Abuja, Nigeria"
-96,victorvhs017,Victor Hugo dos Santos,59,8,50,323,False,Infisical,Brazil
-97,HannesOberreiter,Hannes,58,37,50,41,False,,Austria
-98,OMSociety,山海学社OMSociety,58,7,50,78,False,,
-99,mizzzuno,しらす,58,3,50,44,True,"Dept. of Applied Computer Engr.,Sch. of Info. Sci. & Tech., Tokai Univ.",Kanagawa Japan
-100,mrigankad,Mriganka Dey,58,12,46,41,False,Wayam AI,"Bengaluru, India"
-101,narmstrong-berri,Nate Armstrong,58,7,50,297,False,,
-102,ryotat7,Ryota Tokodai,58,9,50,43,False,@Google,"Tokyo, Japan"
-103,x-labb,Lucien,58,7,50,102,False,,Geneva
-104,yucheng-berri,yucheng-berri,58,7,50,287,False,,
-105,yujonglee-berri,yujonglee,58,7,50,283,False,,
-106,NathanTarbert,Nathan 🔶 Tarbert,57,267,50,10,True,@answerLoops,USA
+60,andrewhuhh,Andrew Huang,60,11,50,284,False,,Vancouver
+61,anticorrelator,Dustin Ngo,60,33,50,125,False,,
+62,ataibarkai,Atai Barkai,60,222,50,45,False,CopilotKit.ai,
+63,blindmansion,Nick Golden,60,11,35,66,False,,
+64,chitalian,Justin Torre,60,260,49,78,False,Helicone ,San Francisco
+65,chuenchen309,Andrew Chen,60,25,50,76,False,,"Taipei, Taiwan"
+66,colegottdank,,60,37,49,47,False,,
+67,contextablemark,Mark,60,35,50,85,False,,
+68,helmipradita,Helmi Pradita,60,13,50,112,False,,"Mojokerto, Jawa Timur"
+69,jakehulberg,Jake,60,100,50,109,False,,"Houston, Tx"
+70,katiemn,Katie Nguyen,60,65,48,53,False,@ google,
+71,krrish-berri-2,Krrish Dholakia,60,46,50,218,False,@BerriAI ,
+72,lb-vn,Andrey,60,21,49,614,False,@Infisical ,
+73,leninworld,Lenin Mookiah,60,61,50,150,False,,Universe
+74,maidul98,Maidul Islam,60,120,50,87,False,founder @Infisical,localhost
+75,octo-patch,Octopus,60,241,50,62,False,Independent Developer,San Francisco
+76,olearycrew,Brendan O'Leary,60,60,50,150,False,@ComposioHQ ,United States
+77,piexian,氕氙,60,72,50,47,False,,China
+78,pratyushdeosingh,Pratyush Deo Singh,60,24,50,118,False,,
+79,ryan-crabbe-berri,,60,13,50,418,False,,
+80,saifsmailbox98,Saif Ur Rahman,60,40,50,1061,False,@Infisical ,
+81,scott-ray-wilson,Scott Wilson,60,26,50,758,False,,
+82,shaohuzhang1,,60,35,50,79,False,,
+83,sheensantoscapadngan,Sheen,60,93,50,626,False,@Infisical,Philippines
+84,tridha643,Tri,60,22,50,70,False,@ComposioHQ,
+85,varonix0,varonix,60,106,50,254,False,@Infisical,
+86,wabicai,wabiwabo,60,27,50,993,False,@OneKeyHQ ,
+87,wcqqq1214,Wei Chengqian,60,16,50,108,False,Guangxi University,"Nanning, China"
+88,whatevertogo,whatevertogo,60,26,50,82,False,中国,成都 
+89,xiehuanyi,Huanyi Xie,60,10,50,99,False,KAUST,
+90,yuneng-berri,yuneng-jiang,60,44,50,136,False,,
+91,zhangkom,zhang.kom,60,35,50,89,False,intel,"shenzhen, China"
+92,AI-WFox,Tam K. Pham,59,9,50,121,False,,Vietnam
+93,H2Shami,Hammad Shami,59,8,50,98,False,,
+94,carlosmonastyrski,,59,9,50,580,False,,
+95,justinsheu,Justin Sheu,59,8,38,249,False,,
+96,kerry-berri,Kerry Lu,59,9,50,464,False,LiteLLM,San Francisco
+97,mrigankad,Mriganka Dey,59,12,50,42,False,Wayam AI,"Bengaluru, India"
+98,seung-waedet,Seung-wa Akpan,59,8,26,53,False,,"Abuja, Nigeria"
+99,victorvhs017,Victor Hugo dos Santos,59,8,50,323,False,Infisical,Brazil
+100,yujonglee-berri,yujonglee,59,8,50,278,False,,
+101,OMSociety,山海学社OMSociety,58,7,50,78,False,,
+102,kevinWangSheng,Shawn,58,23,50,41,False,,
+103,mizzzuno,しらす,58,3,50,44,True,"Dept. of Applied Computer Engr.,Sch. of Info. Sci. & Tech., Tokai Univ.",Kanagawa Japan
+104,ryotat7,Ryota Tokodai,58,9,50,43,False,@Google,"Tokyo, Japan"
+105,x-labb,Lucien,58,7,50,126,False,,Geneva
+106,yucheng-berri,yucheng-berri,58,7,50,360,False,,
 107,Railgun19457,Misaka Mikoto,57,10,34,37,False,,
-108,Sisyphbaous-DT-Project,C₂₂H₂₅NO₆,57,25,22,76,False,Digital Twin,浙江
-109,holtskinner,Holt Skinner,57,1272,47,27,False,@google ,"Austin, TX"
-110,koeria,koeria,57,6,50,75,False,Google,
-111,tylerslaton,Tyler Slaton,57,149,50,33,False,CopilotKit,"San Francisco, CA"
-112,yfrigui2,Yasmine Frigui,57,6,50,163,False,,
-113,AgriciDaniel,Agrici Daniel,56,4038,50,3,False,@AI-Marketing-Hub,
-114,LWWZH,Zihao,56,5,50,256,False,,"VIC, Australia"
-115,MauryaQbit,Dhananjay Maurya,56,7,23,145,False,,"Mumbai, India"
-116,MindOfqc,MindOfqc,56,4,50,429,False,Hunan University of Technology,"Zhuzhou, Hunan, China"
+108,Sisyphbaous-DT-Project,C₂₂H₂₅NO₆,57,26,22,76,False,Digital Twin,浙江
+109,koeria,koeria,57,6,50,80,False,Google,
+110,tylerslaton,Tyler Slaton,57,149,50,33,False,CopilotKit,"San Francisco, CA"
+111,yfrigui2,Yasmine Frigui,57,6,50,163,False,,
+112,AgriciDaniel,Agrici Daniel,56,4048,50,3,False,@AI-Marketing-Hub,
+113,HannesOberreiter,Hannes,56,37,50,35,False,,Austria
+114,MauryaQbit,Dhananjay Maurya,56,7,23,145,False,,"Mumbai, India"
+115,MindOfqc,MindOfqc,56,4,50,398,False,Hunan University of Technology,"Zhuzhou, Hunan, China"
+116,NathanTarbert,Nathan 🔶 Tarbert,56,267,50,7,True,@answerLoops,USA
 117,NavpreetSSidhu,,56,5,27,110,False,,
-118,Shizoqua,Lanre Shittu,56,40,50,35,False,,United Kingdom
-119,Vligai,Vlad Ligai,56,4,50,136,False,,
-120,XTsat,,56,57,24,36,False,,
-121,kevinWangSheng,Shawn,56,23,50,34,False,,
-122,markjoin123,markxu,56,5,26,86,False,,"Beijing, China"
-123,mikeldking,Mikyo King,56,167,49,35,False,Arize AI,San Francisco
-124,n-o-t-mugen,Mruthunjai Govindaraju,56,4,31,89,False,,
-125,sebastian-de,Sebastian Fleer,56,5,37,54,False,,
-126,zhiwuyazhe-fjr,Jiarui Fan,56,22,50,35,False,Tianjin University,"Tianjin,China"
-127,PedroMarianoAlmeida,Pedro Almeida,55,93,32,15,True,,"Rio de Janeiro, Brazil"
-128,Razepriv,Razeen Shaheed,55,1,50,100,True,WebVerse Arena,"Chennai, India"
-129,harshbhx,Harsh Bhanushali,55,10,50,15,True,@dualmindlabs,"Vadodara, Gujarat"
-130,Divyanshgupta2580,Divyansh Gupta ,54,8,50,31,False,,
-131,HoneyTyagii,Honey Tyagi,54,14,19,47,False,,INDIA
-132,KrrishSR4,Krish Mishra,54,22,23,18,True,,
-133,VanillaNahida,香草味的纳西妲喵,54,192,22,34,False,Luminar-Group @Luminar-Group,"Guangzhou, China"
-134,WarGloom,,54,3,50,115,False,,
-135,WhiteZeek,Oui,54,3,50,128,False,,
-136,connabyss,CH,54,7,50,34,False,,
-137,nanami7777777,ango,54,3,25,59,False,Beijing University of Chemical Technology,Beijing University of Chemical Technology
-138,piexian,氕氙,54,72,50,27,False,,China
-139,pm25coder,,54,3,50,99,False,,
-140,reacher-z,Yuxuan Zhang,54,148,50,19,False,,
-141,rickarize,Rick Steele,54,3,50,80,False,,
-142,rorz,Rory McMeekin,54,16,46,29,False,@PudHQ,"London, UK"
-143,Leeyuno0419,이유노,53,2,50,119,False,,
-144,kvnloo,Kevin Rajan,53,89,50,10,True,@loo-ai ,"Chicago, IL"
-145,luna-jl,Luna,53,2,40,113,False,Judgment Labs,
-146,pacocartones,Paco Cartones,53,196,50,25,False,,
-147,NetVar1337,M.H (NetVar),52,165,50,6,True,BitterSecurity.com / Hashward.io,Norway
-148,SeanGearin,Sean Gearin,52,11,27,23,False,"Indistinct, Inc.","Atlanta, GA"
-149,mantoujun12,一张白纸,52,6,50,32,False,,"Hainan, China"
-150,Avinesh,Avinesh Kumar,51,5,50,30,False,@SUSE,Prague
-151,Enesuygurs,Enes Uygur,51,6,50,13,True,,Türkiye
-152,noron12234,Lin Junrong,51,8,19,39,False,Agora,Taiwan
-153,switchcasestudio,Moses Atia Poston,51,32,50,19,False,Switch Case Studio,"Portland, OR"
-154,Haohao-end,Haohao,50,32,50,13,False,4Paradigm,Mars
-155,KhaledSaeed18,Khaled Saeed,50,412,50,0,True,,Lebanon
-156,LoopGlitch26,,50,206,50,1,True,,
-157,Pybsama,sama Pyb,50,5,50,29,False,,
-158,SHANNWD,SHANN,50,0,50,104,False,,
-159,Utkarsh-Singhal-26,Utkarsh Singhal,50,49,50,1,True,,
-160,VIOLETee0,,50,1,50,69,False,,
-161,cgycorey,cgycorey,50,9,50,18,False,,
-162,costajohnt,John Costa,50,60,50,0,True,HPE,San Francisco Bay Area
-163,gericdong,Eric Dong,50,134,49,17,False,,
-164,hemanthexe,Hemanth,50,0,34,46,False,,Bengaluru
-165,justelson,justelson,50,2,22,106,False,,
-166,lingyun14beta,lingyun14,50,0,50,88,False,,
-167,lukasmoschitz,Lukas Moschitz,50,1,50,139,False,,"Vienna, Austria"
-168,mikeyerke,Mike Yerke,50,3,50,33,False,Diligent,"Austin, TX"
-169,warren618,Haozhe Wu,50,495,50,0,True,The University Of Hong Kong,HONG KONG
-170,xizhuomengcontin,Xizhuo,50,16,50,17,False,,
-171,zbysir,bysir,50,27,22,26,False,,chengdu
-172,Hung1510,Hung Dev,49,6,23,28,False,NONPAREY,"Ho Chi Minh City, Vietnam"
-173,Manoj7ar,Manoj Kumar,49,16,50,13,False,,Ireland
-174,VamikaSinghal,Vamika Singhal,49,8,29,15,False,,Bay Area
-175,binyangzhu000-sudo,nb213,49,25,50,14,False,,
-176,ghchinoy,G. Hussain Chinoy,49,129,50,3,False,,
-177,mengqing88,,49,0,24,54,False,,
-178,phh235,Andrew Hoang,49,9,24,5,True,Aube,Vietnam
-179,timeance,zariba,49,11,50,13,False,,China
-180,JoshuaC215,Joshua Carroll,48,135,50,9,False,,"Oakland, CA"
-181,Kiborgik,PETRO YAKOVYSHYN,48,5,42,6,True,,
-182,Sarthak-Bhagat2006,Sarthak Bhagat,48,10,31,10,False,NoBrokerage.com,"Pune, Maharashtra"
-183,EnderRomantice,Ender,47,49,43,7,False,A mysterious AI startup,Chengdu
-184,Enferlain,imi,47,14,22,15,False,,
-185,MuggleJinx,Xiaotian Jin,47,14,50,3,False,KAUST,KSA
-186,andrewhuhh,Andrew Huang,47,11,50,6,False,,Vancouver
-187,jigyasujuneja,,47,1,42,36,False,,
-188,wanghe-fit2cloud,王贺,47,107,50,0,False,fit2cloud,"Beijing, China"
-189,weijinglin,Linyu,47,31,12,83,False,,
-190,130040167,cw.huang,46,2,50,26,False,,中国
-191,ArcueidMP,ArcueidMP,46,15,50,4,False,,
-192,CNCoreSteb,CN_CoreSteb,46,8,28,7,False,,Brisbane
-193,JCodesMore,,46,782,50,4,False,,
-194,Joshua-Medvinsky,Joshua,46,4,15,46,False,Failsafe,Singapore
-195,SijanBhandari17,Sijan Bhandari,46,17,50,3,False,,
-196,alphan3231,Alphan Özcan,46,6,26,13,False,,Izmir
-197,calebephrem,Caleb,46,1011,50,3,False,@open-devhub ,/home/caleb
-198,cheehook,,46,4,15,105,False,Intel,
-199,lan-yonghui,蘭,46,15,50,3,False,,
-200,lz37,zerozawa,46,6,14,48,False,,
+118,Vligai,Vlad Ligai,56,4,50,136,False,,
+119,XTsat,,56,57,24,36,False,,
+120,holtskinner,Holt Skinner,56,1274,47,25,False,@google ,"Austin, TX"
+121,joshua-berri,,56,5,50,356,False,,
+122,kenneth-berri,,56,4,50,393,False,,
+123,markjoin123,markxu,56,5,26,86,False,,"Beijing, China"
+124,mikeldking,Mikyo King,56,166,49,35,False,Arize AI,San Francisco
+125,n-o-t-mugen,Mruthunjai Govindaraju,56,4,32,90,False,,
+126,sebastian-de,Sebastian Fleer,56,5,37,54,False,,
+127,zhiwuyazhe-fjr,Jiarui Fan,56,22,50,35,False,Tianjin University,"Tianjin,China"
+128,Divyanshgupta2580,Divyansh Gupta ,55,9,50,34,False,,
+129,HoneyTyagii,Honey Tyagi,55,14,20,53,False,,INDIA
+130,PedroMarianoAlmeida,Pedro Almeida,55,93,32,15,True,,"Rio de Janeiro, Brazil"
+131,Razepriv,Razeen Shaheed,55,1,50,100,True,WebVerse Arena,"Chennai, India"
+132,Charlie284,Charlie Harper,54,9,46,16,True,,"Illinois, USA"
+133,KrrishSR4,Krish Mishra,54,21,23,18,True,,
+134,VanillaNahida,香草味的纳西妲喵,54,192,22,34,False,Luminar-Group @Luminar-Group,"Guangzhou, China"
+135,WhiteZeek,Oui,54,3,50,123,False,,
+136,nanami7777777,ango,54,3,29,62,False,Beijing University of Chemical Technology,Beijing University of Chemical Technology
+137,pm25coder,,54,3,50,99,False,,
+138,reacher-z,Yuxuan Zhang,54,150,50,18,False,,
+139,rickarize,Rick Steele,54,3,50,80,False,,
+140,rorz,Rory McMeekin,54,16,46,29,False,@PudHQ,"London, UK"
+141,Enesuygurs,Enes Uygur,53,6,50,18,True,,Türkiye
+142,Leeyuno0419,이유노,53,2,50,45,False,,
+143,alvinttang,Alvin Tang,53,4,28,36,False,AlvinsClub.ai,Toronto / Singapore
+144,luna-jl,Luna,53,2,40,113,False,Judgment Labs,
+145,mantoujun12,一张白纸,53,6,50,33,False,,"Hainan, China"
+146,pacocartones,Paco Cartones,53,215,50,26,False,,
+147,AlexMKX,Alexander K,52,12,50,22,False,@GFN-CIS ,World
+148,NetVar1337,M.H (NetVar),52,171,50,6,True,BitterSecurity.com / Hashward.io,Norway
+149,SeanGearin,Sean Gearin,52,11,27,23,False,"Indistinct, Inc.","Atlanta, GA"
+150,kvnloo,Kevin Rajan,52,89,50,8,True,@loo-ai ,"Chicago, IL"
+151,mikeyerke,Mike Yerke,52,4,50,35,False,Diligent,"Austin, TX"
+152,costajohnt,John Costa,51,59,50,4,True,HPE,San Francisco Bay Area
+153,noron12234,Lin Junrong,51,8,19,39,False,Agora,Taiwan
+154,switchcasestudio,Moses Atia Poston,51,32,50,19,False,Switch Case Studio,"Portland, OR"
+155,Haohao-end,Haohao,50,32,50,13,False,4Paradigm,Mars
+156,KhaledSaeed18,Khaled Saeed,50,408,50,0,True,,Lebanon
+157,LoopGlitch26,,50,205,50,1,True,,
+158,PHLIH,YaMaDa,50,3,21,136,False,,
+159,Pybsama,sama Pyb,50,5,50,29,False,,
+160,SHANNWD,SHANN,50,0,50,58,False,,
+161,Utkarsh-Singhal-26,Utkarsh Singhal,50,49,50,1,True,,
+162,VIOLETee0,,50,1,50,71,False,,
+163,alphan3231,Alphan Özcan,50,6,32,26,False,,Izmir
+164,binyangzhu000-sudo,nb213,50,25,50,15,False,,
+165,cgycorey,cgycorey,50,9,50,18,False,,
+166,chhayankjain,Chhayank,50,17,50,0,True,Visa,Texas
+167,gericdong,Eric Dong,50,137,49,17,False,,
+168,harshbhx,Harsh Bhanushali,50,10,50,0,True,@dualmindlabs,"Vadodara, Gujarat"
+169,hemanthexe,Hemanth,50,0,38,50,False,,Bengaluru
+170,justelson,justelson,50,2,22,106,False,,
+171,lingyun14beta,lingyun14,50,0,50,88,False,,
+172,lukasmoschitz,Lukas Moschitz,50,1,50,139,False,,"Vienna, Austria"
+173,mengqing88,,50,0,26,59,False,,
+174,warren618,Haozhe Wu,50,497,50,0,True,The University Of Hong Kong,HONG KONG
+175,xizhuomengcontin,Xizhuo,50,16,50,17,False,,
+176,zbysir,bysir,50,26,22,26,False,,chengdu
+177,Hung1510,Hung Dev,49,6,23,28,False,NONPAREY,"Ho Chi Minh City, Vietnam"
+178,VamikaSinghal,Vamika Singhal,49,8,30,16,False,,Bay Area
+179,connabyss,CH,49,7,50,18,False,,
+180,ghchinoy,G. Hussain Chinoy,49,129,50,3,False,,
+181,phh235,Andrew Hoang,49,9,24,5,True,Aube,Vietnam
+182,timeance,zariba,49,11,50,13,False,,China
+183,DavidHLP,DavidHLP,48,11,50,11,False,,
+184,JoshuaC215,Joshua Carroll,48,135,50,9,False,,"Oakland, CA"
+185,Kiborgik,PETRO YAKOVYSHYN,48,5,42,6,True,,
+186,Sarthak-Bhagat2006,Sarthak Bhagat,48,10,31,10,False,NoBrokerage.com,"Pune, Maharashtra"
+187,EnderRomantice,Ender,47,48,43,7,False,A mysterious AI startup,Chengdu
+188,MuggleJinx,Xiaotian Jin,47,14,50,3,False,KAUST,KSA
+189,jigyasujuneja,,47,1,42,36,False,,
+190,wanghe-fit2cloud,王贺,47,106,50,0,False,fit2cloud,"Beijing, China"
+191,weijinglin,Linyu,47,31,12,83,False,,
+192,130040167,cw.huang,46,2,50,25,False,,中国
+193,ArcueidMP,ArcueidMP,46,14,50,4,False,,
+194,CNCoreSteb,CN_CoreSteb,46,8,28,7,False,,Brisbane
+195,ChrisRoyse,Chris Royse,46,215,50,0,False,ocrprovenance.com,
+196,JCodesMore,,46,783,50,4,False,,
+197,Joshua-Medvinsky,Joshua,46,4,15,46,False,Failsafe,Singapore
+198,SijanBhandari17,Sijan Bhandari,46,17,50,3,False,,
+199,calebephrem,Caleb,46,1010,50,3,False,@open-devhub ,/home/caleb
+200,cheehook,,46,4,15,105,False,Intel,
